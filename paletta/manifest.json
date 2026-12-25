@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "app": "paletta",
   "packs": [
     {
@@ -35,6 +35,12 @@
     {
       "month": "2026-12",
       "file": "pack-2026-12.json",
+      "version": "1.0.0",
+      "count": 8
+    },
+    {
+      "month": "2027-01",
+      "file": "pack-2027-01.json",
       "version": "1.0.0",
       "count": 8
     }
