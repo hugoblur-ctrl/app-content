@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "month": "2027-01",
+  "categories": {
+    "pigment": "안료·미술사",
+    "traditional": "전통색",
+    "nature": "자연·과학"
+  },
+  "stories": [
+    {
+      "id": "p202701-first-sunrise",
+      "nameKo": "새해 첫 해",
+      "nameEn": "First Sunrise",
+      "hex": "#F06A3C",
+      "category": "nature",
+      "summary": "새해 첫날 수평선 위로 떠오르는 주홍빛",
+      "story": "해가 낮게 뜰 때 빛은 두꺼운 대기를 지나며 푸른 쪽을 잃고, 붉은빛과 주황빛이 남는다. 날마다 뜨는 해지만, 한 해의 첫 아침에는 이 색을 보려고 사람들이 바닷가와 산에 모인다."
+    },
+    {
+      "id": "p202701-winter-narcissus",
+      "nameKo": "겨울 수선화",
+      "nameEn": "Winter Narcissus",
+      "hex": "#F4DC6A",
+      "category": "nature",
+      "summary": "찬 바람 속에 피는 수선화의 맑은 노랑",
+      "story": "수선화 가운데에는 봄을 기다리지 않고 한겨울에 피는 것이 있다. 제주에서는 1월에도 꽃을 볼 수 있다. 추위 속에서 먼저 켜진 작은 등불 같은 노랑이다."
+    },
+    {
+      "id": "p202701-alpenglow",
+      "nameKo": "알펜글로",
+      "nameEn": "Alpenglow",
+      "hex": "#E88FA0",
+      "category": "nature",
+      "summary": "해 뜨기 전후 설산을 물들이는 분홍빛",
+      "story": "해가 뜨기 직전이나 진 직후, 눈 덮인 봉우리가 잠시 분홍으로 물드는 현상이다. 이름은 알프스에서 왔지만 다른 높은 산에서도 볼 수 있다. 차가운 눈이 가장 따뜻해 보이는 몇 분의 색이다."
+    },
+    {
+      "id": "p202701-garnet",
+      "nameKo": "가넷",
+      "nameEn": "Garnet",
+      "hex": "#8C1238",
+      "category": "nature",
+      "summary": "1월의 탄생석, 석류알을 닮은 검붉은빛",
+      "story": "가넷이라는 이름은 석류를 뜻하는 라틴어에서 왔다고 전해진다. 붉은 결정이 석류알을 닮았기 때문이다. 오늘날에는 1월의 탄생석으로 꼽힌다."
+    },
+    {
+      "id": "p202701-smalt",
+      "nameKo": "스몰트",
+      "nameEn": "Smalt",
+      "hex": "#3D4FA8",
+      "category": "pigment",
+      "summary": "코발트 유리를 갈아 만든 차가운 파랑",
+      "story": "코발트로 물들인 파란 유리를 곱게 갈아 만든 안료다. 16~17세기 유럽 화가들이 값비싼 울트라마린을 대신해 쓰기도 했다. 세월이 지나면 회색으로 바래기도 해, 지금 보는 그림의 하늘은 처음과 다를 수 있다."
+    },
+    {
+      "id": "p202701-blue-hour",
+      "nameKo": "푸른 시간",
+      "nameEn": "Blue Hour",
+      "hex": "#2E3F7A",
+      "category": "nature",
+      "summary": "해 진 뒤 눈 위에 내려앉는 짙은 파랑",
+      "story": "해가 지평선 아래로 내려간 뒤, 하늘은 한동안 깊은 파랑으로 가득 찬다. 높은 곳의 오존이 붉은 쪽 빛을 덜어 내기 때문이다. 눈이 쌓인 날에는 땅까지 같은 파랑이 된다."
+    },
+    {
+      "id": "p202701-frozen-river",
+      "nameKo": "언 강",
+      "nameEn": "Frozen River",
+      "hex": "#7FB8B4",
+      "category": "nature",
+      "summary": "두껍게 언 강 얼음 속의 푸른 녹빛",
+      "story": "맑은 얼음은 얇으면 투명하지만, 두꺼워질수록 푸른빛이 돈다. 빛이 얼음을 지나며 붉은 쪽을 조금씩 잃기 때문이다. 멈춘 듯 보이는 이 색 아래로 강물은 계속 흐른다."
+    },
+    {
+      "id": "p202701-ink-wash-gray",
+      "nameKo": "수묵 회색",
+      "nameEn": "Ink Wash Gray",
+      "hex": "#6F7078",
+      "category": "traditional",
+      "summary": "먹에 물을 풀어 얻는 겨울 산수의 회색",
+      "story": "수묵화는 먹 하나에 물의 양을 달리해 짙고 옅음을 만든다. 눈 덮인 산은 종이를 비워 두고, 그늘과 나무만 이 회색으로 칠해 드러내기도 한다. 덜 칠할수록 겨울이 깊어지는 색이다."
+    }
+  ]
+}
